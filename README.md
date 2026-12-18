@@ -10,8 +10,8 @@
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uiuiqkjn/uiuiqkjn/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uiuiqkjn/uiuiqkjn/output/github-contribution-grid-snake.svg">
-  <img alt="贪吃蛇在我的 GitHub 贡献日历上穿行" width="100%" src="https://raw.githubusercontent.com/uiuiqkjn/uiuiqkjn/output/github-contribution-grid-snake.svg">
-</picture>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/uiuiqkjn/uiuiqkjn/output/rooftop-snake.svg" width="100%" alt="贪吃蛇在屋顶的星空中收集星星，每颗星代表一个有 GitHub 贡献的日子。">
+  <br>
+  <sub>每个有贡献的日子，都会点亮一颗星。</sub>
+</p>
