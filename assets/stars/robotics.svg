@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 154" width="270" height="154">
+<title>real-stanford / Diffusion Policy · 机器人学习</title>
+<style>
+ @media(max-width:190px) {
+   .name {font-size:26px;letter-spacing:-.5px}
+   .author {font-size:21px}
+ }
+</style>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1">
+  <stop stop-color="#12274b"/><stop offset=".55" stop-color="#226b92"/><stop offset="1" stop-color="#12274b"/>
+ </linearGradient>
+</defs>
+<rect width="270" height="154" fill="url(#sky)" rx="12"/>
+<path fill="#99f3e9" opacity=".75" d="M12 23h2v3h3v2h-3v3h-2v-3h-3v-2h3ZM219 32h2v2h-2ZM60 44h2v2h-2ZM75 27h2v2h-2ZM203 49h2v2h-2ZM213 31h2v3h3v2h-3v3h-2v-3h-3v-2h3ZM212 25h2v2h-2ZM253 79h2v2h-2ZM188 47h2v2h-2ZM24 75h2v2h-2ZM29 27h2v2h-2ZM30 35h2v3h3v2h-3v3h-2v-3h-3v-2h3ZM190 42h2v2h-2ZM195 12h2v2h-2ZM21 33h2v2h-2ZM40 77h2v2h-2ZM8 20h2v2h-2ZM40 60h2v3h3v2h-3v3h-2v-3h-3v-2h3ZM13 35h2v2h-2ZM81 74h2v2h-2Z"/>
+<path d="M242 17h11v11M253 17l-13 13" stroke="#99f3e9" stroke-width="2.5" fill="none"/>
+
+<g transform="translate(91 12) scale(2)" stroke="#111c49" stroke-width="2" stroke-linejoin="round">
+ <path fill="#87dcff" d="M9 31L3 15l6-3 7 17Z"/>
+ <path fill="#a3f4e9" d="M6 11L22 3l3 5-16 9Z"/>
+ <path fill="#6988f1" d="M25 3l12 11-4 5L21 8Z"/>
+ <path fill="#6282e7" d="M1 35v-4h4v-4h13v4h4v4Z"/>
+ <path fill="#cbffeb" d="M3 10h7v8H3zM19 2h8v8h-8zM31 13h8v6h-8Z"/>
+ <path fill="none" stroke-width="3" d="M35 19v3M31 28l-2-3 2-3h8l2 3-2 3"/>
+ <path fill="#ffb16b" d="M32 29h6v6h-6Z"/>
+</g>
+<path fill="#ffac7c" d="M101 36h6v7h-6zM134 21h6v6h-6zM158 41h6v6h-6z"/>
+<path fill="#94edfc" d="M87 81h93v2H87zM105 73h19v3h-19z"/>
+
+<g font-family="system-ui, sans-serif" text-anchor="middle">
+ <text class="name" x="135" y="111" fill="white" font-weight="700" font-size="21">Diffusion Policy</text>
+ <text class="author" x="135" y="138" fill="#99f3e9" font-size="15" font-weight="500">real-stanford</text>
+</g>
+</svg>
