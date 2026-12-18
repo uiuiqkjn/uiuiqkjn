@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/rooftop.webp" width="100%" alt="晚霞下，两只像素小猫在屋顶打羽毛球">
-</p>
-
 <div align="center">
 
 ### 咕噜咕哩布　<code>@uiuiqkjn</code>
