@@ -2,9 +2,6 @@
 
 ### 咕噜咕哩布　<code>@uiuiqkjn</code>
 
-喜欢计算机视觉、图形学和机器人。<br>合上电脑，去打羽毛球。🏸
-
-</div>
 
 <p align="center"><strong>⭐ 开源收藏</strong>　·　<a href="https://github.com/uiuiqkjn?tab=stars">全部 Stars ↗</a></p>
 
